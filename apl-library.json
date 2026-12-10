@@ -3,7 +3,7 @@
  "package": "spinesUtils",
  "version": "1.0.0",
  "title": "مكتبة spinesutils للغة APL",
- "description": "مكتبة spinesUtils للغة APL. كلمات عربية للغة APL تلف حزمة spinesUtils.",
+ "description": "أدوات مساعدة للتطوير بأسماء عربية: السجلات والزخارف والنماذج.",
  "entry": "spinesutils_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
